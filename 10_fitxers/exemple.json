@@ -1,0 +1,18 @@
+{
+  "dispositiu": "Estació UAB",
+  "actiu": true,
+  "periode_s": 5,
+  "observacions": null,
+  "lectures": [
+    {
+      "sensor": "T1",
+      "valor": 21.5,
+      "unitat": "°C"
+    },
+    {
+      "sensor": "H1",
+      "valor": 45.0,
+      "unitat": "%"
+    }
+  ]
+}
